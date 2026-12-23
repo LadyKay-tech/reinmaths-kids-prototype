@@ -1,0 +1,9 @@
+{
+  "name": "reinmaths-adventure",
+  "private": true,
+  "description": "ReinMaths children's maths adventure redesign concept. Not the live product.",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "build": "node -e \"console.log('static redesign concept')\""
+  }
+}
